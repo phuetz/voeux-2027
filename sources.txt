@@ -1,0 +1,42 @@
+Colmar · 2027
+
+Création de Patrice HUETZ, société AGILE UP. Tous droits réservés.
+Le marché de fête, le feu d’artifice et les éclairages sont imaginés.
+Les silhouettes, les étals et les bâtiments sont dessinés en 3D.
+Musique · Colmar 2027, le bouquet de minuit, Patrice HUETZ, Agile Up
+
+
+Données de Colmar, extraits du 2026-12-26
+IGN, BD TOPO®, LiDAR HD, RGE ALTI® et BD ORTHO®, Licence Ouverte 2.0.
+Emprises et hauteurs, relief, Lauch, arbres, formes des toits.
+© les contributeurs d’OpenStreetMap, ODbL 1.0, extrait du 2026-12-26.
+Voies, ponts, mobilier et commerces. www.openstreetmap.org/copyright
+Données dérivées du quartier et des façades sous ODbL 1.0, avec mention
+de l’IGN. Fichiers colmar.bin (JSON), sol.bin et loin.bin, compression gzip.
+© les contributeurs d’OpenStreetMap et IGN (BD TOPO®, Licence Ouverte 2.0) · ODbL 1.0
+
+Les couleurs et certains ornements ont été interprétés d’après les
+références ci-dessous. Aucune photographie n’est intégrée à la carte.
+Jorge Franganillo · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_-_50282987571.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_15.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_16.jpg
+Ben & Gab · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar,_August_2015_B_&_G_09.jpg
+Ben & Gab · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar,_August_2015_B_&_G_11.jpg
+Xiyang Xing · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Quai_de_la_poissonnerie_1.jpg
+Jean-Pol Grandmont · CC BY 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:0_Colmar_-_Grand'Rue_et_Place_du_Marché_aux_Fruits.JPG
+Jean-Pol Grandmont · CC BY 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:0_Colmar_-_Petite_Venise_(2).jpg
+Jean-Pol Grandmont · CC BY 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:0_Colmar_-_Petite_Venise_(3).JPG
+Jorge Franganillo · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_(51226832628).jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_20.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_21.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_24.jpg
+mededeler · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_straatbeeld_architectuur_kanaal_bloemen.jpg
+olive.titus · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_October_2022_OT_39.jpg
+mededeler · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_straatbeeld_architectuur_-_53884296632.jpg
+DimiTalen · CC0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colorful_façades,_Rue_de_la_Poissonnerie,_Colmar,_2026.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_26.jpg
+sergei.gussev · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_29.jpg
+Jorge Franganillo · CC BY 2.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Colmar_(51226631206).jpg
+
+Moteur three.js · licence MIT reproduite dans THREE.txt.
+Les droits de la création sont précisés dans LICENSE.
