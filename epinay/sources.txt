@@ -1,0 +1,58 @@
+Épinay-sur-Seine · 2027
+
+Création de Patrice HUETZ, société AGILE UP. Tous droits réservés.
+Création indépendante, qui n'est pas une publication officielle de la ville. L’hôtel de ville est reconstitué en 3D. Les illuminations et le feu d’artifice sont imaginés.
+Eine unabhängige Gestaltung. Dies ist keine offizielle Veröffentlichung der Stadt. Das Rathaus wurde in 3D nachgebildet. Die Festbeleuchtung und das Feuerwerk sind frei erfunden.
+An independent creation. This is not an official publication of the city. The town hall is a 3D reconstruction. The festive lights and fireworks are imagined.
+Musique · Le bouquet de minuit, Patrice HUETZ, AGILE UP
+
+Épinay-sur-Seine · IGN, BD TOPO®, LiDAR HD, RGE ALTI® et BD ORTHO®, Licence Ouverte 2.0, extrait du 2026-12-22.
+Relief, bâtiments, toitures, parvis et arbres. Certains détails sont interprétés.
+© les contributeurs d’OpenStreetMap, ODbL 1.0, extrait du 2026-12-22.
+Voirie, mobilier et chemins. www.openstreetmap.org/copyright
+Données dérivées du quartier sous ODbL 1.0, avec mention de l’IGN.
+Fichiers epinay.bin (JSON) et sol.bin, compression gzip.
+
+Photos de référence · Aucune photographie incorporée
+Epinay-Hotel de Ville.JPG · Scanné par Claude Shoshany · domaine public · https://commons.wikimedia.org/wiki/File:Epinay-Hotel_de_Ville.JPG
+Mairie de Épinay-sur-Seine.jpg · Olivier2000, Wikipédia en français · CC BY 1.0 · https://commons.wikimedia.org/wiki/File:Mairie_de_%C3%89pinay-sur-Seine.jpg
+Vue du château de Don François d'Assise à Epinay-sur-Seine en Février 1907. PH38950.jpg · Inconnu, photographe · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Vue_du_ch%C3%A2teau_de_Don_Fran%C3%A7ois_d%27Assise_%C3%A0_Epinay-sur-Seine_en_F%C3%A9vrier_1907._PH38950.jpg
+Épinay-sur-Seine.Hôtel de ville, façade principale.jpg · Auteur inconnu · domaine public · https://commons.wikimedia.org/wiki/File:%C3%89pinay-sur-Seine.H%C3%B4tel_de_ville,_fa%C3%A7ade_principale.jpg
+Épinay-sur-Seine.Mairie et jardins.jpg · Auteur inconnu · domaine public · https://commons.wikimedia.org/wiki/File:%C3%89pinay-sur-Seine.Mairie_et_jardins.jpg
+Hôtel ville Épinay Seine 1.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%89pinay_Seine_1.jpg
+Hôtel ville Épinay Seine 2.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%89pinay_Seine_2.jpg
+Hôtel ville Épinay Seine 3.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%89pinay_Seine_3.jpg
+Hôtel ville Épinay Seine 4.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%89pinay_Seine_4.jpg
+Hôtel ville Épinay Seine 5.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%89pinay_Seine_5.jpg
+BD ORTHO®, vue aérienne · IGN · Licence Ouverte 2.0 · https://geoservices.ign.fr/bdortho
+ANCRE - EPINAY - L'Eglise.JPG · Scanné par Claude_villetaneuse · domaine public · https://commons.wikimedia.org/wiki/File:ANCRE_-_EPINAY_-_L%27Eglise.JPG
+Epinay-sur-Seine.Eglise.jpg · Auteur inconnu · domaine public · https://commons.wikimedia.org/wiki/File:Epinay-sur-Seine.Eglise.jpg
+M 43 3 dégats de la guerre de 1870 (église).jpg · inconnu. Versement & modifications ː G.Garitan · domaine public · https://commons.wikimedia.org/wiki/File:M_43_3_d%C3%A9gats_de_la_guerre_de_1870_(%C3%A9glise).jpg
+Épinay-sur-Seine.Place de l'Église.jpg · Auteur inconnu · domaine public · https://commons.wikimedia.org/wiki/File:%C3%89pinay-sur-Seine.Place_de_l%27%C3%89glise.jpg
+Église Saint Médard - Épinay-sur-Seine (FR93) - 2022-08-13 - 1.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_M%C3%A9dard_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_1.jpg
+Église Saint Médard - Épinay-sur-Seine (FR93) - 2022-08-13 - 2.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_M%C3%A9dard_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_2.jpg
+Église Saint Médard - Épinay-sur-Seine (FR93) - 2022-08-13 - 3.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_M%C3%A9dard_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_3.jpg
+Église St Médard - Épinay-sur-Seine (FR93) - 2020-05-29 - 1.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_St_M%C3%A9dard_-_%C3%89pinay-sur-Seine_(FR93)_-_2020-05-29_-_1.jpg
+Église St Médard Épinay Seine 1.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_St_M%C3%A9dard_%C3%89pinay_Seine_1.jpg
+Église St Médard Épinay Seine 10.jpg · Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%C3%89glise_St_M%C3%A9dard_%C3%89pinay_Seine_10.jpg
+Chemin de halage, série de 95 vues, ici celle du saule et du mur · Nzau · CC BY-SA 4.0 · Panoramax (instance OpenStreetMap France) · https://api.panoramax.xyz/#focus=pic&pic=fc26dc6f-722f-4e39-857d-50acd0182e80
+Parc Hôtel Ville - Épinay-sur-Seine (FR93) - 2022-08-13 - 1 · Chabe01 · CC BY-SA 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Parc_H%C3%B4tel_Ville_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_1.jpg
+Parc Hôtel Ville - Épinay-sur-Seine (FR93) - 2022-08-13 - 2 · Chabe01 · CC BY-SA 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:Parc_H%C3%B4tel_Ville_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_2.jpg
+Allée Justes - Épinay-sur-Seine (FR93) - 2022-08-13 - 1 · Chabe01 · CC BY-SA 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:All%C3%A9e_Justes_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_1.jpg
+Allée Justes - Épinay-sur-Seine (FR93) - 2022-08-13 - 2 · Chabe01 · CC BY-SA 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:All%C3%A9e_Justes_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_2.jpg
+Allée Justes - Épinay-sur-Seine (FR93) - 2022-08-13 - 3 · Chabe01 · CC BY-SA 4.0 · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:All%C3%A9e_Justes_-_%C3%89pinay-sur-Seine_(FR93)_-_2022-08-13_-_3.jpg
+
+Textures Poly Haven · CC0 1.0 · https://polyhaven.com/license
+Teinte, contraste et format adaptés.
+| paves | https://polyhaven.com/a/patterned_cobblestone | Rob Tuytel |
+| dalles | https://polyhaven.com/a/cobblestone_pavement | Charlotte Baglioni |
+| trottoir | https://polyhaven.com/a/concrete_pavement_02 | Charlotte Baglioni |
+| route | https://polyhaven.com/a/asphalt_04 | Jenelle van Heerden, Sergej Majboroda |
+| tuile | https://polyhaven.com/a/clay_roof_tiles_03 | Amal Kumar |
+| ardoise | https://polyhaven.com/a/roof_slates_03 | Rob Tuytel |
+| crepi | https://polyhaven.com/a/painted_plaster_wall | Amal Kumar |
+| pierre | https://polyhaven.com/a/sandstone_blocks_08 | Rob Tuytel |
+| herbe | https://polyhaven.com/a/leafy_grass | Charlotte Baglioni |
+
+Moteur three.js · licence MIT reproduite dans THREE.txt.
+Les droits de la création sont précisés dans LICENSE.
