@@ -1,0 +1,216 @@
+Mulhouse · 2027
+
+Création de Patrice HUETZ, société AGILE UP. Tous droits réservés.
+Musique · Le bouquet de minuit, Patrice HUETZ, AGILE UP
+
+[fr]
+Données de Mulhouse, photographies et licences
+Création indépendante. Cette carte n’est pas une publication officielle de la Ville de Mulhouse. La place de la Réunion est reconstituée en 3D. Les étoffes, les illuminations et le feu d’artifice sont imaginés.
+IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · Licence Ouverte 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0 · extrait du 2026-12-22
+© les contributeurs d’OpenStreetMap https://www.openstreetmap.org/copyright · ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/ · extrait du 2026-12-22
+Bâtiments, relief, arbres et toits d’après l’IGN. Voies, mobilier et commerces d’après OpenStreetMap. Données dérivées du quartier et des façades sous ODbL 1.0 avec mention de l’IGN. mulhouse.bin ./mulhouse.bin (JSON) · sol.bin ./sol.bin · gzip
+44 façades avec niveaux et style lus sur photo. Geovelo via Panoramax, 2019 · Licence Ouverte 2.0. Certaines teintes et ouvertures sont estimées. 95 bâtiments relus à l’œil sur des photos libres, regardées sans être reprises (Geovelo via Panoramax, Licence Ouverte 2.0 ; fgouget via Panoramax, CC BY-SA 4.0) : teintes, encadrements, volets, arcades, pans de bois. 1955 façades déduites des gabarits et du style local. © les contributeurs d’OpenStreetMap et IGN (BD TOPO®, Licence Ouverte 2.0) · ODbL 1.0. Les finitions et les décors peints sont imaginés.
+Grès du temple adapté de la photo ci-dessous. Murs recadrés, lumière uniformisée, pierres et joints recomposés pour obtenir une texture répétable. Mulhouse Temple.jpg https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg · Jon Worth · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.fr
+Photos de référence des façades, consultées sans être incorporées · Panoramax · Geovelo (Licence Ouverte 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0) · fgouget (CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+Photos de référence des façades, consultées sans être incorporées · Panoramax
+Panoramax 9b970bc0-1e43-496d-9673-637ebf56cc8a https://api.panoramax.xyz/#focus=pic&pic=9b970bc0-1e43-496d-9673-637ebf56cc8a · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 7c81f801-08e2-42d6-bda9-b8488c1afc4c https://api.panoramax.xyz/#focus=pic&pic=7c81f801-08e2-42d6-bda9-b8488c1afc4c · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 https://api.panoramax.xyz/#focus=pic&pic=948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 96fd01ac-8314-4800-907f-64a5f2ab50df https://api.panoramax.xyz/#focus=pic&pic=96fd01ac-8314-4800-907f-64a5f2ab50df · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 https://api.panoramax.xyz/#focus=pic&pic=ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax fefb6475-2e2d-44eb-bafb-855aa04e3ffe https://api.panoramax.xyz/#focus=pic&pic=fefb6475-2e2d-44eb-bafb-855aa04e3ffe · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax fca89309-c20d-4b4f-8806-02fbd1cf9358 https://api.panoramax.xyz/#focus=pic&pic=fca89309-c20d-4b4f-8806-02fbd1cf9358 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax a62ffa9d-8ec6-4af8-a56e-62a4403a5095 https://api.panoramax.xyz/#focus=pic&pic=a62ffa9d-8ec6-4af8-a56e-62a4403a5095 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 31d01293-030b-42a0-b4d1-1140b53cb5ec https://api.panoramax.xyz/#focus=pic&pic=31d01293-030b-42a0-b4d1-1140b53cb5ec · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax fac53e00-47a8-4db3-8b94-14cf527c8bdd https://api.panoramax.xyz/#focus=pic&pic=fac53e00-47a8-4db3-8b94-14cf527c8bdd · fgouget · CC BY-SA 4.0 · 2017-11-02
+Panoramax a5390cea-bee3-4262-9b18-27f2eb287c62 https://api.panoramax.xyz/#focus=pic&pic=a5390cea-bee3-4262-9b18-27f2eb287c62 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax f180f139-6fd6-4b64-a46f-4754f0ff2818 https://api.panoramax.xyz/#focus=pic&pic=f180f139-6fd6-4b64-a46f-4754f0ff2818 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax cfff0517-2ab9-4872-97f5-b99503dfe04e https://api.panoramax.xyz/#focus=pic&pic=cfff0517-2ab9-4872-97f5-b99503dfe04e · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 0a9a64e1-6729-4952-b434-92bb2f2d813a https://api.panoramax.xyz/#focus=pic&pic=0a9a64e1-6729-4952-b434-92bb2f2d813a · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 https://api.panoramax.xyz/#focus=pic&pic=ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 84921f0c-5a91-49fc-bf1d-f8ce518d4c5b https://api.panoramax.xyz/#focus=pic&pic=84921f0c-5a91-49fc-bf1d-f8ce518d4c5b · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax c9477649-9cf6-4b50-b608-dc1481493006 https://api.panoramax.xyz/#focus=pic&pic=c9477649-9cf6-4b50-b608-dc1481493006 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax eb0bb195-88dd-4138-8326-0848ec53cc2b https://api.panoramax.xyz/#focus=pic&pic=eb0bb195-88dd-4138-8326-0848ec53cc2b · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 5953eb58-a333-443c-8cea-084f8a534091 https://api.panoramax.xyz/#focus=pic&pic=5953eb58-a333-443c-8cea-084f8a534091 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 3d35d3d1-afff-4e74-884e-0b1b68d714ef https://api.panoramax.xyz/#focus=pic&pic=3d35d3d1-afff-4e74-884e-0b1b68d714ef · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 4da8e97b-de39-4fbe-a173-c550b39a05a5 https://api.panoramax.xyz/#focus=pic&pic=4da8e97b-de39-4fbe-a173-c550b39a05a5 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 658a5338-a225-4e86-9165-8b82d3d01220 https://api.panoramax.xyz/#focus=pic&pic=658a5338-a225-4e86-9165-8b82d3d01220 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 4ab56b07-34c4-4f01-b8fa-4f66002123d5 https://api.panoramax.xyz/#focus=pic&pic=4ab56b07-34c4-4f01-b8fa-4f66002123d5 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 37608824-4937-4877-9d2e-177a4adee6a2 https://api.panoramax.xyz/#focus=pic&pic=37608824-4937-4877-9d2e-177a4adee6a2 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 67216eee-0711-45e6-ab28-a385a1c46153 https://api.panoramax.xyz/#focus=pic&pic=67216eee-0711-45e6-ab28-a385a1c46153 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Panoramax 16373f19-6359-4349-af89-5e073ddd09e4 https://api.panoramax.xyz/#focus=pic&pic=16373f19-6359-4349-af89-5e073ddd09e4 · Geovelo · Licence Ouverte 2.0 · 2019-04-25
+Photographies du temple utilisées uniquement comme références · Wikimedia Commons
+Cathédrale de Mulhouse.jpg https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_Mulhouse.jpg · François  Philipp from Darmstadt, Germany · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.fr · Temple Saint-Étienne
+Gezicht op de Temple Saint-Étienne te Mulhouse, RP-F-2006-31-87.jpg https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Temple_Saint-%C3%89tienne_te_Mulhouse,_RP-F-2006-31-87.jpg · Rijksmuseum · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.fr · Temple Saint-Étienne
+Marché de Noël de Mulhouse (25489343078).jpg https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_Mulhouse_(25489343078).jpg · guillaume.s · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.fr · Temple Saint-Étienne
+Mulhouse (45843460474).jpg https://commons.wikimedia.org/wiki/File:Mulhouse_(45843460474).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.fr · Temple Saint-Étienne
+Mulhouse, Alsace, Rue du Sauvage (32701038458).jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_Alsace,_Rue_du_Sauvage_(32701038458).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.fr · Temple Saint-Étienne
+Mulhouse, église protestante - btv1b102015119.jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_%C3%A9glise_protestante_-_btv1b102015119.jpg · Bernhoeft, Charles. Illustrateur · domaine public · Temple Saint-Étienne
+Mulhousedepuisrebberg.jpg https://commons.wikimedia.org/wiki/File:Mulhousedepuisrebberg.jpg · Ville de Mulhouse · domaine public · Temple Saint-Étienne
+Mulhousevue.jpg https://commons.wikimedia.org/wiki/File:Mulhousevue.jpg · Jipéto · domaine public · Temple Saint-Étienne
+Stephanskirche Steinbachplatz Muelhausen 1900.jpg https://commons.wikimedia.org/wiki/File:Stephanskirche_Steinbachplatz_Muelhausen_1900.jpg · Auteur inconnu · domaine public · Temple Saint-Étienne
+Poly Haven https://polyhaven.com/license · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.fr · Teinte, contraste et format adaptés.
+paves https://polyhaven.com/a/patterned_cobblestone · Rob Tuytel
+dalles https://polyhaven.com/a/cobblestone_pavement · Charlotte Baglioni
+trottoir https://polyhaven.com/a/concrete_pavement_02 · Charlotte Baglioni
+route https://polyhaven.com/a/asphalt_04 · Jenelle van Heerden, Sergej Majboroda
+tuile https://polyhaven.com/a/clay_roof_tiles_03 · Amal Kumar
+ardoise https://polyhaven.com/a/roof_slates_03 · Rob Tuytel
+crepi https://polyhaven.com/a/painted_plaster_wall · Amal Kumar
+pierre https://polyhaven.com/a/sandstone_blocks_08 · Rob Tuytel
+herbe https://polyhaven.com/a/leafy_grass · Charlotte Baglioni
+
+[de]
+Daten zu Mülhausen, Fotos und Lizenzen
+Diese Karte ist eine unabhängige Kreation und keine offizielle Veröffentlichung der Stadt Mülhausen. Die Place de la Réunion wurde in 3D nachgebildet. Die Stoffmuster, die Festbeleuchtung und das Feuerwerk sind frei erfunden.
+IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · Offene Lizenz 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0 · Stand 2026-12-22
+© OpenStreetMap-Mitwirkende https://www.openstreetmap.org/copyright · ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/ · Stand 2026-12-22
+Gebäude, Gelände, Bäume und Dächer nach IGN. Straßen, Stadtmobiliar und Geschäfte nach OpenStreetMap. Die abgeleiteten Quartiers- und Fassadendaten stehen unter ODbL 1.0 mit Quellenangabe IGN. mulhouse.bin ./mulhouse.bin (JSON) · sol.bin ./sol.bin · gzip
+Bei 44 Fassaden wurden Geschosse und Stil anhand von Fotos bestimmt (Geovelo via Panoramax, 2019 · Offene Lizenz 2.0). Einige Farben und Öffnungen sind geschätzt. Bei 95 Gebäuden wurden Farben, Einfassungen, Läden, Arkaden und Fachwerk anhand frei lizenzierter Fotos überprüft, ohne die Bilder zu übernehmen (Geovelo via Panoramax, Offene Lizenz 2.0 ; fgouget via Panoramax, CC BY-SA 4.0). 1955 Fassaden wurden aus den Gebäudeformen und dem örtlichen Baustil abgeleitet (© OpenStreetMap-Mitwirkende und IGN (BD TOPO®, Offene Lizenz 2.0) · ODbL 1.0). Details und gemalte Verzierungen sind frei erfunden.
+Sandstein des Tempels nach dem folgenden Foto. Die Mauern wurden zugeschnitten, die Beleuchtung angeglichen und Steine und Fugen für eine nahtlos wiederholbare Textur neu angeordnet. Mulhouse Temple.jpg https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg · Jon Worth · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.de
+Referenzfotos der Fassaden, nur zur Ansicht verwendet · Panoramax · Geovelo (Offene Lizenz 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0) · fgouget (CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+Referenzfotos der Fassaden, nur zur Ansicht verwendet · Panoramax
+Panoramax 9b970bc0-1e43-496d-9673-637ebf56cc8a https://api.panoramax.xyz/#focus=pic&pic=9b970bc0-1e43-496d-9673-637ebf56cc8a · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 7c81f801-08e2-42d6-bda9-b8488c1afc4c https://api.panoramax.xyz/#focus=pic&pic=7c81f801-08e2-42d6-bda9-b8488c1afc4c · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 https://api.panoramax.xyz/#focus=pic&pic=948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 96fd01ac-8314-4800-907f-64a5f2ab50df https://api.panoramax.xyz/#focus=pic&pic=96fd01ac-8314-4800-907f-64a5f2ab50df · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 https://api.panoramax.xyz/#focus=pic&pic=ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax fefb6475-2e2d-44eb-bafb-855aa04e3ffe https://api.panoramax.xyz/#focus=pic&pic=fefb6475-2e2d-44eb-bafb-855aa04e3ffe · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax fca89309-c20d-4b4f-8806-02fbd1cf9358 https://api.panoramax.xyz/#focus=pic&pic=fca89309-c20d-4b4f-8806-02fbd1cf9358 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax a62ffa9d-8ec6-4af8-a56e-62a4403a5095 https://api.panoramax.xyz/#focus=pic&pic=a62ffa9d-8ec6-4af8-a56e-62a4403a5095 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 31d01293-030b-42a0-b4d1-1140b53cb5ec https://api.panoramax.xyz/#focus=pic&pic=31d01293-030b-42a0-b4d1-1140b53cb5ec · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax fac53e00-47a8-4db3-8b94-14cf527c8bdd https://api.panoramax.xyz/#focus=pic&pic=fac53e00-47a8-4db3-8b94-14cf527c8bdd · fgouget · CC BY-SA 4.0 · 2017-11-02
+Panoramax a5390cea-bee3-4262-9b18-27f2eb287c62 https://api.panoramax.xyz/#focus=pic&pic=a5390cea-bee3-4262-9b18-27f2eb287c62 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax f180f139-6fd6-4b64-a46f-4754f0ff2818 https://api.panoramax.xyz/#focus=pic&pic=f180f139-6fd6-4b64-a46f-4754f0ff2818 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax cfff0517-2ab9-4872-97f5-b99503dfe04e https://api.panoramax.xyz/#focus=pic&pic=cfff0517-2ab9-4872-97f5-b99503dfe04e · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 0a9a64e1-6729-4952-b434-92bb2f2d813a https://api.panoramax.xyz/#focus=pic&pic=0a9a64e1-6729-4952-b434-92bb2f2d813a · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 https://api.panoramax.xyz/#focus=pic&pic=ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 84921f0c-5a91-49fc-bf1d-f8ce518d4c5b https://api.panoramax.xyz/#focus=pic&pic=84921f0c-5a91-49fc-bf1d-f8ce518d4c5b · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax c9477649-9cf6-4b50-b608-dc1481493006 https://api.panoramax.xyz/#focus=pic&pic=c9477649-9cf6-4b50-b608-dc1481493006 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax eb0bb195-88dd-4138-8326-0848ec53cc2b https://api.panoramax.xyz/#focus=pic&pic=eb0bb195-88dd-4138-8326-0848ec53cc2b · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 5953eb58-a333-443c-8cea-084f8a534091 https://api.panoramax.xyz/#focus=pic&pic=5953eb58-a333-443c-8cea-084f8a534091 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 3d35d3d1-afff-4e74-884e-0b1b68d714ef https://api.panoramax.xyz/#focus=pic&pic=3d35d3d1-afff-4e74-884e-0b1b68d714ef · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 4da8e97b-de39-4fbe-a173-c550b39a05a5 https://api.panoramax.xyz/#focus=pic&pic=4da8e97b-de39-4fbe-a173-c550b39a05a5 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 658a5338-a225-4e86-9165-8b82d3d01220 https://api.panoramax.xyz/#focus=pic&pic=658a5338-a225-4e86-9165-8b82d3d01220 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 4ab56b07-34c4-4f01-b8fa-4f66002123d5 https://api.panoramax.xyz/#focus=pic&pic=4ab56b07-34c4-4f01-b8fa-4f66002123d5 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 37608824-4937-4877-9d2e-177a4adee6a2 https://api.panoramax.xyz/#focus=pic&pic=37608824-4937-4877-9d2e-177a4adee6a2 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 67216eee-0711-45e6-ab28-a385a1c46153 https://api.panoramax.xyz/#focus=pic&pic=67216eee-0711-45e6-ab28-a385a1c46153 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Panoramax 16373f19-6359-4349-af89-5e073ddd09e4 https://api.panoramax.xyz/#focus=pic&pic=16373f19-6359-4349-af89-5e073ddd09e4 · Geovelo · Offene Lizenz 2.0 · 2019-04-25
+Fotos der Stephanskirche, nur als Vorlage verwendet · Wikimedia Commons
+Cathédrale de Mulhouse.jpg https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_Mulhouse.jpg · François  Philipp from Darmstadt, Germany · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.de · Temple Saint-Étienne
+Gezicht op de Temple Saint-Étienne te Mulhouse, RP-F-2006-31-87.jpg https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Temple_Saint-%C3%89tienne_te_Mulhouse,_RP-F-2006-31-87.jpg · Rijksmuseum · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.de · Temple Saint-Étienne
+Marché de Noël de Mulhouse (25489343078).jpg https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_Mulhouse_(25489343078).jpg · guillaume.s · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.de · Temple Saint-Étienne
+Mulhouse (45843460474).jpg https://commons.wikimedia.org/wiki/File:Mulhouse_(45843460474).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.de · Temple Saint-Étienne
+Mulhouse, Alsace, Rue du Sauvage (32701038458).jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_Alsace,_Rue_du_Sauvage_(32701038458).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.de · Temple Saint-Étienne
+Mulhouse, église protestante - btv1b102015119.jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_%C3%A9glise_protestante_-_btv1b102015119.jpg · Bernhoeft, Charles. Illustrateur · gemeinfrei · Temple Saint-Étienne
+Mulhousedepuisrebberg.jpg https://commons.wikimedia.org/wiki/File:Mulhousedepuisrebberg.jpg · Ville de Mulhouse · gemeinfrei · Temple Saint-Étienne
+Mulhousevue.jpg https://commons.wikimedia.org/wiki/File:Mulhousevue.jpg · Jipéto · gemeinfrei · Temple Saint-Étienne
+Stephanskirche Steinbachplatz Muelhausen 1900.jpg https://commons.wikimedia.org/wiki/File:Stephanskirche_Steinbachplatz_Muelhausen_1900.jpg · Unbekannter Autor · gemeinfrei · Temple Saint-Étienne
+Poly Haven https://polyhaven.com/license · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.de · Farbton, Kontrast und Format angepasst.
+paves https://polyhaven.com/a/patterned_cobblestone · Rob Tuytel
+dalles https://polyhaven.com/a/cobblestone_pavement · Charlotte Baglioni
+trottoir https://polyhaven.com/a/concrete_pavement_02 · Charlotte Baglioni
+route https://polyhaven.com/a/asphalt_04 · Jenelle van Heerden, Sergej Majboroda
+tuile https://polyhaven.com/a/clay_roof_tiles_03 · Amal Kumar
+ardoise https://polyhaven.com/a/roof_slates_03 · Rob Tuytel
+crepi https://polyhaven.com/a/painted_plaster_wall · Amal Kumar
+pierre https://polyhaven.com/a/sandstone_blocks_08 · Rob Tuytel
+herbe https://polyhaven.com/a/leafy_grass · Charlotte Baglioni
+
+[en]
+Mulhouse data, photographs and licences
+An independent creation. This card is not an official publication of the City of Mulhouse. Place de la Réunion is a 3D reconstruction. The fabric patterns, festive lights and fireworks are imagined.
+IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · Open Licence 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0 · as of 2026-12-22
+© OpenStreetMap contributors https://www.openstreetmap.org/copyright · ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/ · as of 2026-12-22
+Buildings, terrain, trees and roofs based on IGN data. Streets, street furniture and shops based on OpenStreetMap. Derived district and façade data are available under ODbL 1.0 with attribution to IGN. mulhouse.bin ./mulhouse.bin (JSON) · sol.bin ./sol.bin · gzip
+Storeys and styles of 44 façades were identified from photographs (Geovelo via Panoramax, 2019 · Open Licence 2.0). Some colours and openings are estimates. Colours, surrounds, shutters, arcades and timber framing on 95 buildings were checked against freely licensed photographs, which are not included (Geovelo via Panoramax, Open Licence 2.0 ; fgouget via Panoramax, CC BY-SA 4.0). A further 1955 façades were inferred from building dimensions and local styles (© OpenStreetMap contributors and IGN (BD TOPO®, Open Licence 2.0) · ODbL 1.0). Finishes and painted decorations are imaginary.
+Temple sandstone adapted from the photograph below. The walls were cropped, the lighting evened out and the stone courses and joints rearranged to make a seamless texture. Mulhouse Temple.jpg https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg · Jon Worth · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.en
+Façade photographs used for reference only · Panoramax · Geovelo (Open Licence 2.0 https://www.data.gouv.fr/datasets/licence-ouverte-2-0) · fgouget (CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+Façade photographs used for reference only · Panoramax
+Panoramax 9b970bc0-1e43-496d-9673-637ebf56cc8a https://api.panoramax.xyz/#focus=pic&pic=9b970bc0-1e43-496d-9673-637ebf56cc8a · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 7c81f801-08e2-42d6-bda9-b8488c1afc4c https://api.panoramax.xyz/#focus=pic&pic=7c81f801-08e2-42d6-bda9-b8488c1afc4c · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 https://api.panoramax.xyz/#focus=pic&pic=948e30e3-aad3-4e73-bfe4-8d65af6ee8e1 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 96fd01ac-8314-4800-907f-64a5f2ab50df https://api.panoramax.xyz/#focus=pic&pic=96fd01ac-8314-4800-907f-64a5f2ab50df · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 https://api.panoramax.xyz/#focus=pic&pic=ce19f4bc-e7c7-4abd-b7ef-5264fc5a6896 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax fefb6475-2e2d-44eb-bafb-855aa04e3ffe https://api.panoramax.xyz/#focus=pic&pic=fefb6475-2e2d-44eb-bafb-855aa04e3ffe · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax fca89309-c20d-4b4f-8806-02fbd1cf9358 https://api.panoramax.xyz/#focus=pic&pic=fca89309-c20d-4b4f-8806-02fbd1cf9358 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax a62ffa9d-8ec6-4af8-a56e-62a4403a5095 https://api.panoramax.xyz/#focus=pic&pic=a62ffa9d-8ec6-4af8-a56e-62a4403a5095 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 31d01293-030b-42a0-b4d1-1140b53cb5ec https://api.panoramax.xyz/#focus=pic&pic=31d01293-030b-42a0-b4d1-1140b53cb5ec · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax fac53e00-47a8-4db3-8b94-14cf527c8bdd https://api.panoramax.xyz/#focus=pic&pic=fac53e00-47a8-4db3-8b94-14cf527c8bdd · fgouget · CC BY-SA 4.0 · 2017-11-02
+Panoramax a5390cea-bee3-4262-9b18-27f2eb287c62 https://api.panoramax.xyz/#focus=pic&pic=a5390cea-bee3-4262-9b18-27f2eb287c62 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax f180f139-6fd6-4b64-a46f-4754f0ff2818 https://api.panoramax.xyz/#focus=pic&pic=f180f139-6fd6-4b64-a46f-4754f0ff2818 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax cfff0517-2ab9-4872-97f5-b99503dfe04e https://api.panoramax.xyz/#focus=pic&pic=cfff0517-2ab9-4872-97f5-b99503dfe04e · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 0a9a64e1-6729-4952-b434-92bb2f2d813a https://api.panoramax.xyz/#focus=pic&pic=0a9a64e1-6729-4952-b434-92bb2f2d813a · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 https://api.panoramax.xyz/#focus=pic&pic=ad02a0d6-b80a-4761-8ae6-c80f2ff8c841 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 84921f0c-5a91-49fc-bf1d-f8ce518d4c5b https://api.panoramax.xyz/#focus=pic&pic=84921f0c-5a91-49fc-bf1d-f8ce518d4c5b · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax c9477649-9cf6-4b50-b608-dc1481493006 https://api.panoramax.xyz/#focus=pic&pic=c9477649-9cf6-4b50-b608-dc1481493006 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax eb0bb195-88dd-4138-8326-0848ec53cc2b https://api.panoramax.xyz/#focus=pic&pic=eb0bb195-88dd-4138-8326-0848ec53cc2b · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 5953eb58-a333-443c-8cea-084f8a534091 https://api.panoramax.xyz/#focus=pic&pic=5953eb58-a333-443c-8cea-084f8a534091 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 3d35d3d1-afff-4e74-884e-0b1b68d714ef https://api.panoramax.xyz/#focus=pic&pic=3d35d3d1-afff-4e74-884e-0b1b68d714ef · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 4da8e97b-de39-4fbe-a173-c550b39a05a5 https://api.panoramax.xyz/#focus=pic&pic=4da8e97b-de39-4fbe-a173-c550b39a05a5 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 658a5338-a225-4e86-9165-8b82d3d01220 https://api.panoramax.xyz/#focus=pic&pic=658a5338-a225-4e86-9165-8b82d3d01220 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 4ab56b07-34c4-4f01-b8fa-4f66002123d5 https://api.panoramax.xyz/#focus=pic&pic=4ab56b07-34c4-4f01-b8fa-4f66002123d5 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 37608824-4937-4877-9d2e-177a4adee6a2 https://api.panoramax.xyz/#focus=pic&pic=37608824-4937-4877-9d2e-177a4adee6a2 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 67216eee-0711-45e6-ab28-a385a1c46153 https://api.panoramax.xyz/#focus=pic&pic=67216eee-0711-45e6-ab28-a385a1c46153 · Geovelo · Open Licence 2.0 · 2019-04-25
+Panoramax 16373f19-6359-4349-af89-5e073ddd09e4 https://api.panoramax.xyz/#focus=pic&pic=16373f19-6359-4349-af89-5e073ddd09e4 · Geovelo · Open Licence 2.0 · 2019-04-25
+Temple photographs used for reference only · Wikimedia Commons
+Cathédrale de Mulhouse.jpg https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_Mulhouse.jpg · François  Philipp from Darmstadt, Germany · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.en · Temple Saint-Étienne
+Gezicht op de Temple Saint-Étienne te Mulhouse, RP-F-2006-31-87.jpg https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Temple_Saint-%C3%89tienne_te_Mulhouse,_RP-F-2006-31-87.jpg · Rijksmuseum · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.en · Temple Saint-Étienne
+Marché de Noël de Mulhouse (25489343078).jpg https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_Mulhouse_(25489343078).jpg · guillaume.s · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.en · Temple Saint-Étienne
+Mulhouse (45843460474).jpg https://commons.wikimedia.org/wiki/File:Mulhouse_(45843460474).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.en · Temple Saint-Étienne
+Mulhouse, Alsace, Rue du Sauvage (32701038458).jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_Alsace,_Rue_du_Sauvage_(32701038458).jpg · Jorge Franganillo from Barcelona, Spain · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/deed.en · Temple Saint-Étienne
+Mulhouse, église protestante - btv1b102015119.jpg https://commons.wikimedia.org/wiki/File:Mulhouse,_%C3%A9glise_protestante_-_btv1b102015119.jpg · Bernhoeft, Charles. Illustrateur · public domain · Temple Saint-Étienne
+Mulhousedepuisrebberg.jpg https://commons.wikimedia.org/wiki/File:Mulhousedepuisrebberg.jpg · Ville de Mulhouse · public domain · Temple Saint-Étienne
+Mulhousevue.jpg https://commons.wikimedia.org/wiki/File:Mulhousevue.jpg · Jipéto · public domain · Temple Saint-Étienne
+Stephanskirche Steinbachplatz Muelhausen 1900.jpg https://commons.wikimedia.org/wiki/File:Stephanskirche_Steinbachplatz_Muelhausen_1900.jpg · Unknown author · public domain · Temple Saint-Étienne
+Poly Haven https://polyhaven.com/license · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/deed.en · Hue, contrast and format adjusted.
+paves https://polyhaven.com/a/patterned_cobblestone · Rob Tuytel
+dalles https://polyhaven.com/a/cobblestone_pavement · Charlotte Baglioni
+trottoir https://polyhaven.com/a/concrete_pavement_02 · Charlotte Baglioni
+route https://polyhaven.com/a/asphalt_04 · Jenelle van Heerden, Sergej Majboroda
+tuile https://polyhaven.com/a/clay_roof_tiles_03 · Amal Kumar
+ardoise https://polyhaven.com/a/roof_slates_03 · Rob Tuytel
+crepi https://polyhaven.com/a/painted_plaster_wall · Amal Kumar
+pierre https://polyhaven.com/a/sandstone_blocks_08 · Rob Tuytel
+herbe https://polyhaven.com/a/leafy_grass · Charlotte Baglioni
+
+emblemes/temple-loin.glb · Temple Saint-Étienne, modèle AGILE UP d’après OpenStreetMap. Images incorporées
+gres · adaptation de Jon Worth, CC BY 2.0
+atlas · ornements sculptés par AGILE UP avec cette même adaptation du grès
+temple-loin-ardoise_c · ardoise patinée, Rob Tuytel, Poly Haven, CC0
+pieces/collection-rue.glb · mobilier, AGILE UP
+pieces/atlas-rue-neutre.webp · texture du mobilier, AGILE UP
+textures/paves_c.webp · Rob Tuytel · Poly Haven, CC0
+textures/paves_n.webp · Rob Tuytel · Poly Haven, CC0
+textures/paves_r.webp · Rob Tuytel · Poly Haven, CC0
+textures/dalles_c.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/dalles_n.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/dalles_r.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/trottoir_c.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/trottoir_n.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/trottoir_r.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/route_c.webp · Jenelle van Heerden, Sergej Majboroda · Poly Haven, CC0
+textures/route_n.webp · Jenelle van Heerden, Sergej Majboroda · Poly Haven, CC0
+textures/route_r.webp · Jenelle van Heerden, Sergej Majboroda · Poly Haven, CC0
+textures/tuile_c.webp · Amal Kumar · Poly Haven, CC0
+textures/tuile_n.webp · Amal Kumar · Poly Haven, CC0
+textures/tuile_r.webp · Amal Kumar · Poly Haven, CC0
+textures/ardoise_c.webp · Rob Tuytel · Poly Haven, CC0
+textures/ardoise_n.webp · Rob Tuytel · Poly Haven, CC0
+textures/ardoise_r.webp · Rob Tuytel · Poly Haven, CC0
+textures/crepi_c.webp · Amal Kumar · Poly Haven, CC0
+textures/crepi_n.webp · Amal Kumar · Poly Haven, CC0
+textures/crepi_r.webp · Amal Kumar · Poly Haven, CC0
+textures/pierre_c.webp · Rob Tuytel · Poly Haven, CC0
+textures/pierre_n.webp · Rob Tuytel · Poly Haven, CC0
+textures/pierre_r.webp · Rob Tuytel · Poly Haven, CC0
+textures/herbe_c.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/herbe_n.webp · Charlotte Baglioni · Poly Haven, CC0
+textures/herbe_r.webp · Charlotte Baglioni · Poly Haven, CC0
+mulhouse.jpg · vue de la carte, Patrice HUETZ, AGILE UP, mêmes crédits de textures
+portrait.jpg · vue de la carte, Patrice HUETZ, AGILE UP, mêmes crédits de textures
+partage.jpg · vue de la carte, Patrice HUETZ, AGILE UP, mêmes crédits de textures
+
+Moteur three.js · licence MIT reproduite dans THREE.txt.
+Earcut 3.0.2 · Mapbox · licence ISC reproduite dans EARCUT.txt.
+Les droits de la création sont précisés dans LICENSE. Les éléments tiers conservent leurs licences.

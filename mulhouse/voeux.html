@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta name="theme-color" content="#0a1834">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob:; img-src 'self' data: blob:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Sous la neige à Mulhouse, le feu d’artifice illumine la place de la Réunion. Une carte de vœux indépendante à partager.">
+  <title>Bonne année 2027 · Mulhouse</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bonne année 2027 à Mulhouse">
+  <meta property="og:description" content="Sous la neige à Mulhouse, le feu d’artifice illumine la place de la Réunion. Une carte de vœux indépendante à partager.">
+  <meta property="og:image" content="https://phuetz.github.io/voeux-2027/mulhouse/partage.jpg">
+  <meta property="og:url" content="https://phuetz.github.io/voeux-2027/mulhouse/voeux.html">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="2027 en étoiles au-dessus de la place de la Réunion à Mulhouse">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bonne année 2027 à Mulhouse">
+  <meta name="twitter:description" content="Sous la neige à Mulhouse, le feu d’artifice illumine la place de la Réunion. Une carte de vœux indépendante à partager.">
+  <meta name="twitter:image" content="https://phuetz.github.io/voeux-2027/mulhouse/partage.jpg">
+  <meta name="twitter:image:alt" content="2027 en étoiles au-dessus de la place de la Réunion à Mulhouse">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./voeux.css">
+  <script type="module" src="./voeux.js"></script>
+</head>
+<body>
+  <picture id="photo">
+    <source media="(max-aspect-ratio: 7/8)" srcset="./portrait.jpg">
+    <img src="./mulhouse.jpg" alt="" fetchpriority="high">
+  </picture>
+  <svg id="or-fixe" viewBox="-6 -6 333 112" aria-hidden="true">
+    <path d="M0 23C6 -10 61 -7 61 24C61 47 7 74 1 100H63
+      M117 0C75 0 75 100 117 100C159 100 159 0 117 0
+      M172 23C178 -10 233 -7 233 24C233 47 179 74 173 100H235
+      M258 12V0H321Q282 60 276 100"/>
+  </svg>
+  <canvas id="scene" hidden aria-hidden="true"></canvas>
+  <video id="film" hidden playsinline muted preload="none"></video>
+  <div id="lointain" aria-hidden="true"><i></i><i></i></div>
+  <button id="ciel" class="ciel" hidden><span data-texte="ciel"></span></button>
+  <header hidden>
+    <button id="infos" aria-label="Crédits">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5h-1m1-3v.2"/></svg>
+    </button>
+    <select id="langue" aria-label="Langue">
+      <option lang="fr" value="fr">Français</option><option lang="de" value="de">Deutsch</option><option lang="en" value="en">English</option>
+    </select>
+  </header>
+  <button id="son" hidden></button>
+  <div id="balade" hidden>
+    <div id="manette" aria-hidden="true"><i></i></div>
+    <p id="consigne"></p>
+  </div>
+  <button id="retour" data-texte="retour" hidden></button>
+  <button id="guide" hidden></button>
+  <main>
+    <section id="couverture">
+      <h1 data-texte="ville">Mulhouse</h1>
+      <div class="annee">2027</div>
+      <div id="statique">
+        <p>Bonne année !</p>
+        
+        <a href="./sources.html">Crédits et sources</a>
+      </div>
+      <button id="ouvrir" class="or" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        <span data-texte="ouvrir">Ouvrir ma carte</span>
+      </button>
+      <div id="attente" role="status" hidden data-texte="attente"></div>
+    </section>
+    <div id="compte" hidden></div>
+    <section id="final" hidden>
+      <div id="salut"><p id="ville" data-texte="ville">Mulhouse</p>
+        <h2 tabindex="-1"><span id="lettres" aria-hidden="true"></span><span id="annee" class="annee" aria-hidden="true">2027</span></h2>
+        <p id="souhait" hidden></p>
+        <p id="signature" hidden><span data-texte="de"></span> <bdi id="auteur"></bdi></p>
+      </div>
+      <div id="actions" hidden>
+        <button id="revoir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg><span data-texte="revoir"></span></button>
+        <button id="ecrire" data-texte="ecrire"></button>
+        <button id="promenade" data-texte="promenade" hidden></button>
+        <button id="partager" class="or" aria-haspopup="dialog" aria-controls="reseaux"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2"/></svg><span data-texte="partager"></span></button>
+      </div>
+      <button id="maison" aria-haspopup="dialog" hidden><span data-texte="creation"></span> <b>AGILE UP</b></button>
+      <div id="etat" role="status"></div>
+    </section>
+  </main>
+  <nav hidden><button id="pause" data-texte="pause"></button><button id="passer" data-texte="passer"></button></nav>
+  <dialog id="edition" aria-labelledby="titre">
+    <button class="fermer" type="button" aria-label="Fermer">×</button>
+    <h2 id="titre" data-texte="ecrire"></h2>
+    <form autocomplete="off">
+      <label for="prenom" data-texte="de"></label>
+      <input id="prenom" maxlength="24" autofocus aria-describedby="aide" spellcheck="false" autocorrect="off">
+      <small id="aide" data-texte="indication"></small>
+      <fieldset><legend data-texte="mot"></legend></fieldset>
+      <small data-texte="prive"></small>
+      <button class="or" data-texte="valider"></button>
+    </form>
+  </dialog>
+  <dialog id="credits" aria-labelledby="titre-credits">
+    <button class="fermer" aria-label="Fermer">×</button>
+    <h2 id="titre-credits" data-texte="credits"></h2>
+    <p data-texte="droits"></p><p data-texte="metier"></p>
+    <p><a href="https://www.agile-up.com/" target="_blank" rel="noopener noreferrer" data-texte="visiter"></a></p>
+    <p><span data-texte="idee"></span> <a href="mailto:patrice.huetz@agile-up.com">patrice.huetz@agile-up.com</a></p>
+    <p data-texte="imagine"></p>
+    <div class="credit-fr"><p>IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · <a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Licence Ouverte 2.0</a><br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© les contributeurs d’OpenStreetMap</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a><br>Grès du temple recadré, éclairage et joints retravaillés. <a href="https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg" target="_blank" rel="noopener noreferrer">Mulhouse Temple.jpg</a> · Jon Worth · <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY 2.0</a><br>Panoramax · Geovelo (<a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Licence Ouverte 2.0</a>) · fgouget (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>)</p><a href="./sources.html#fr" target="_blank" rel="noopener noreferrer">Données de Mulhouse, photographies et licences</a></div>
+<div class="credit-de"><p>IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · <a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Offene Lizenz 2.0</a><br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a><br>Sandstein des Tempels zugeschnitten, Licht und Fugen bearbeitet. <a href="https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg" target="_blank" rel="noopener noreferrer">Mulhouse Temple.jpg</a> · Jon Worth · <a href="https://creativecommons.org/licenses/by/2.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 2.0</a><br>Panoramax · Geovelo (<a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Offene Lizenz 2.0</a>) · fgouget (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>)</p><a href="./sources.html#de" target="_blank" rel="noopener noreferrer">Daten zu Mülhausen, Fotos und Lizenzen</a></div>
+<div class="credit-en"><p>IGN · BD TOPO®, LiDAR HD, RGE ALTI®, BD ORTHO® · <a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Open Licence 2.0</a><br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a><br>Temple sandstone cropped, lighting and joints adjusted. <a href="https://commons.wikimedia.org/wiki/File:Mulhouse_Temple.jpg" target="_blank" rel="noopener noreferrer">Mulhouse Temple.jpg</a> · Jon Worth · <a href="https://creativecommons.org/licenses/by/2.0/deed.en" target="_blank" rel="noopener noreferrer">CC BY 2.0</a><br>Panoramax · Geovelo (<a href="https://www.data.gouv.fr/datasets/licence-ouverte-2-0" target="_blank" rel="noopener noreferrer">Open Licence 2.0</a>) · fgouget (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>)</p><a href="./sources.html#en" target="_blank" rel="noopener noreferrer">Mulhouse data, photographs and licences</a></div>
+  </dialog>
+  <dialog id="reseaux" aria-labelledby="titre-partage" aria-describedby="confidentialite">
+    <button class="fermer" aria-label="Fermer">×</button>
+    <h2 id="titre-partage" data-texte="partager"></h2>
+    <div class="destinations">
+      <button id="natif" class="or" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2"/></svg><span data-texte="natif"></span></button>
+      <a id="whatsapp" rel="noopener noreferrer nofollow" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H10l-6 4v-4H3ZM7 9h10M7 12h6"/></svg>WhatsApp</a>
+      <a id="mail" rel="noopener noreferrer nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2ZM3 6l9 7 9-7"/></svg><span data-texte="email"></span></a>
+      <button id="copie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8h11v13H9zM5 16H3V3h11v2"/></svg><span data-texte="copier"></span></button>
+      <a id="facebook" rel="noopener noreferrer nofollow" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v14H3ZM7 10h10M7 14h6M7 3v3m10-3v3"/></svg>Facebook</a>
+      <a id="x" rel="noopener noreferrer nofollow" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l18-9-6 18-4-7zM11 14 21 3"/></svg>X</a>
+      <a id="linkedin" rel="noopener noreferrer nofollow" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3ZM8 7V4h8v3M3 12h18M10 12v2h4v-2"/></svg>LinkedIn</a>
+    </div>
+    <small id="confidentialite" data-texte="prive"></small>
+  </dialog>
+  <dialog id="copier" aria-labelledby="manuel">
+    <button class="fermer" aria-label="Fermer">×</button>
+    <h2 id="manuel" data-texte="manuel"></h2>
+    <input id="lien" aria-label="Lien de la carte" readonly>
+  </dialog>
+</body>
+</html>
